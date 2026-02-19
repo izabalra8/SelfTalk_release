@@ -1,6 +1,9 @@
+import os
+os.environ['PYOPENGL_PLATFORM'] = 'egl'
+
 import numpy as np
 import librosa
-import os, argparse, pickle
+import argparse, pickle
 from SelfTalk import SelfTalk
 from transformers import Wav2Vec2Processor
 import torch
@@ -11,8 +14,6 @@ from subprocess import call
 import pyrender
 from psbody.mesh import Mesh
 import trimesh
-
-os.environ['PYOPENGL_PLATFORM'] = 'egl'  # egl
 
 
 @torch.no_grad()
